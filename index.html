@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <title>Quiz de Cultura General</title>
+    <link rel="stylesheet" href="estilos.css">
+  </head>
+  <body>
+
+    <div id="app">
+
+      <!-- Pantalla de inicio -->
+<div id="pantalla-inicio">
+  <div id="estrellas"></div>
+  <div id="contenido-inicio">
+    <div id="emoji-sabio">🧠</div>
+    <h1>El Sabio</h1>
+    <p id="subtitulo">¿Cuánto sabes del mundo?</p>
+    <p id="descripcion">15 preguntas de cultura general</p>
+    <button onclick="iniciarJuego()">¡Comenzar las preguntas!</button>
+  </div>
+</div>
+
+      <!-- Pantalla del juego -->
+      <div id="pantalla-juego" class="oculto">
+        <div id="barra-progreso">
+          <div id="progreso"></div>
+        </div>
+        <p id="contador">Pregunta 1 de 15</p>
+        <h2 id="pregunta"></h2>
+        <div id="opciones"></div>
+      </div>
+
+      <!-- Pantalla de resultados -->
+      <div id="pantalla-resultado" class="oculto">
+        <h1 id="emoji-resultado"></h1>
+        <h2 id="titulo-resultado"></h2>
+        <p id="puntaje"></p>
+        <button onclick="reiniciarJuego()">Jugar de nuevo</button>
+      </div>
+
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
